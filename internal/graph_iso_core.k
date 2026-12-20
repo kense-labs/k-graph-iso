@@ -1,4 +1,4 @@
-namespace core;
+namespace graph_iso_core;
 
 import std;
 

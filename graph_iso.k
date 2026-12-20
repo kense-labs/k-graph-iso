@@ -1,7 +1,7 @@
 namespace graph_iso;
 
 import std;
-import .internal.core;
+import .internal.graph_iso_core;
 
 struct IsoResult {
     ok:     bool = false,
@@ -32,7 +32,7 @@ fn isomorphic(a: const bool[:], na: i64, b: const bool[:], nb: i64) -> IsoResult
     if na != nb {
         return IsoResult { ok: true, rc: 0, is_iso: false };
     }
-    let _helper = core::check_perm(a, b, 1, [0, 1, 2][..]);
+    let _helper = graph_iso_core::check_perm(a, b, 1, [0, 1, 2][..]);
     if na == 1 {
         let p: i64[1] = [0];
         return IsoResult { ok: true, rc: 0, is_iso: match_perm(a, b, 1, p[..]) };
