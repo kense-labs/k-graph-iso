@@ -19,5 +19,16 @@ fn main() {
     let bad = graph_iso::isomorphic(a[..], 0, b[..], 3);
     assert(!bad.ok && bad.rc == 1);
     assert(graph_iso::iso_diagnostic(bad.rc) == "unsupported graph size for exact isomorphism (1..3)");
+    // edge coverage
+    let r_diff = graph_iso::isomorphic(a[..], 2, b[..], 3);
+    assert(r_diff.ok && !r_diff.is_iso);
+    let r_n1 = graph_iso::isomorphic(a[..], 1, b[..], 1);
+    assert(r_n1.ok && r_n1.is_iso);
+    var g2a: bool[16] = [false; 16];
+    var g2b: bool[16] = [false; 16];
+    g2a[0 * 4 + 1] = true;
+    g2b[1 * 4 + 0] = true;
+    let r_n2 = graph_iso::isomorphic(g2a[..], 2, g2b[..], 2);
+    assert(r_n2.ok && r_n2.is_iso);
     print("E2E OK");
 }
