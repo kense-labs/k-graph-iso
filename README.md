@@ -1,6 +1,6 @@
 # k-graph-iso
 
-K0776 · 子图同构 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0776 · 子图同构 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 有限图精确同构判定器，在 3 节点以内穷举全部双射置换检验 A[u][v]==B[p(u)][p(v)]，拒绝维数不匹配。
 
@@ -11,7 +11,7 @@ K0776 · 子图同构 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import graph_iso;`：
 
 ```sh
-k add kense-labs/k-graph-iso --version "^0.1.0"
+k add kense-labs/k-graph-iso --version "^0.1.1"
 k lock
 k audit
 ```
