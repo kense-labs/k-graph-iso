@@ -2,7 +2,7 @@ namespace graph_iso_core;
 
 import std;
 
-fn check_perm(a: const bool[:], b: const bool[:], n: i64, p: const i64[:]) -> bool {
+inline fn check_perm(a: const bool[:], b: const bool[:], n: i64, p: const i64[:]) -> bool {
     for u in 0..n {
         for v in 0..n {
             let pu = p[u];
